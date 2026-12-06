@@ -120,5 +120,29 @@
       "unext"
     ],
     "url": "https://www.ufc.com/event/ufc-337"
+  },
+  {
+    "cat": "ufc",
+    "date": "2027-02-28",
+    "time": "09:00",
+    "name": "UFC Fight Night 300",
+    "matchup": "",
+    "venue": "[ 14 ]",
+    "watch": [
+      "unext"
+    ],
+    "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+  },
+  {
+    "cat": "ufc",
+    "date": "2027-03-07",
+    "time": "09:00",
+    "name": "UFC Fight Night 301",
+    "matchup": "",
+    "venue": "Meta Apex",
+    "watch": [
+      "unext"
+    ],
+    "url": "https://www.ufc.com/event/ufc-fight-night-march-06-2027"
   }
 ]
