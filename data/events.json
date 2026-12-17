@@ -91,7 +91,7 @@
     "time": "09:00",
     "name": "UFC Fight Night 300",
     "matchup": "",
-    "venue": "[ 16 ]",
+    "venue": "[ 18 ]",
     "watch": [
       "unext"
     ],
@@ -108,5 +108,17 @@
       "unext"
     ],
     "url": "https://www.ufc.com/event/ufc-fight-night-march-06-2027"
+  },
+  {
+    "cat": "ufc",
+    "date": "2027-03-14",
+    "time": "11:00",
+    "name": "UFC 338",
+    "matchup": "",
+    "venue": "Honda Center",
+    "watch": [
+      "unext"
+    ],
+    "url": "https://www.ufc.com/event/ufc-338"
   }
 ]
