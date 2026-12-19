@@ -120,5 +120,17 @@
       "unext"
     ],
     "url": "https://www.ufc.com/event/ufc-338"
+  },
+  {
+    "cat": "ufc",
+    "date": "2027-03-21",
+    "time": "09:00",
+    "name": "UFC Fight Night 302",
+    "matchup": "",
+    "venue": "The O 2 Arena",
+    "watch": [
+      "unext"
+    ],
+    "url": "https://www.ufc.com/event/ufc-fight-night-march-20-2027"
   }
 ]
