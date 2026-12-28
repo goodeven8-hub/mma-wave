@@ -132,5 +132,17 @@
       "unext"
     ],
     "url": "https://www.ufc.com/event/ufc-fight-night-march-20-2027"
+  },
+  {
+    "cat": "ufc",
+    "date": "2027-03-29",
+    "time": "09:00",
+    "name": "UFC Fight Night 303",
+    "matchup": "",
+    "venue": "IG Arena",
+    "watch": [
+      "unext"
+    ],
+    "url": "https://www.ufc.com/event/ufc-fight-night-march-28-2027"
   }
 ]
