@@ -232,18 +232,24 @@
       "weight": "フェザー級",
       "name": "ラジャブアリ・シェイドゥラエフ",
       "since": "2025年5月4日",
-      "defenses": 4
+      "defenses": 5
     },
     {
       "weight": "バンタム級",
       "name": "ダニー・サバテロ",
       "since": "2025年12月31日",
-      "defenses": 2
+      "defenses": 3
     },
     {
       "weight": "フライ級",
       "name": "トニー・ララミー",
       "since": "2026年11月8日",
+      "defenses": 0
+    },
+    {
+      "weight": "女子スーパーアトム級",
+      "name": "ナターシャ・クジュティナ",
+      "since": "2026年12月31日",
       "defenses": 0
     }
   ],

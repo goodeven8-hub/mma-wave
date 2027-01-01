@@ -1,19 +1,5 @@
 [
   {
-    "cat": "rizin",
-    "date": "2026-12-31",
-    "time": "17:00",
-    "name": "Super Rizin 6",
-    "matchup": "",
-    "venue": "Vantelin Dome Nagoya",
-    "watch": [
-      "unext",
-      "rizin-live",
-      "abema"
-    ],
-    "url": "https://jp.rizinff.com/"
-  },
-  {
     "cat": "ufc",
     "date": "2027-01-17",
     "time": "09:00",
@@ -96,6 +82,34 @@
       "unext"
     ],
     "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+  },
+  {
+    "cat": "rizin",
+    "date": "2027-03-06",
+    "time": "17:00",
+    "name": "Rizin Landmark 17",
+    "matchup": "",
+    "venue": "Anabuki Arena Kagawa",
+    "watch": [
+      "unext",
+      "rizin-live",
+      "abema"
+    ],
+    "url": "https://jp.rizinff.com/"
+  },
+  {
+    "cat": "rizin",
+    "date": "2027-03-06",
+    "time": "17:00",
+    "name": "Rizin World Series in Hawaii",
+    "matchup": "",
+    "venue": "Neal S. Blaisdell Center",
+    "watch": [
+      "unext",
+      "rizin-live",
+      "abema"
+    ],
+    "url": "https://jp.rizinff.com/"
   },
   {
     "cat": "ufc",
